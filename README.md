@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for electrical and electronics engineering graduates, set up for German applications. A tinted khaki rail on the left holds skills, languages, certificates and interests, while the main column lists work experience, education and projects, each project with a line for the standards it followed. Hide the photo and the header closes up on its own. Clean, one accent colour, easy for applicant tracking systems.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for electrical and electronics engineering graduates, set up for German applications.
+
+## Keywords
+
+Voltage resume template, Voltage resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
