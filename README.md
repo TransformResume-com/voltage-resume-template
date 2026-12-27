@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/voltage-resume-template?ref=github)
 
-![Voltage Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a29884-9b29-727f-abda-f1ea6c6e1e71/1798398663103.webp)
+![Voltage Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a29884-9b29-727f-abda-f1ea6c6e1e71/1798400422207.webp)
 
 [Download the sample PDF](voltage-resume-template.pdf)
 
